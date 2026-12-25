@@ -10,7 +10,7 @@
   and the fake server listens without a reverse-DNS lookup.
 - `.githooks/` carries samebytes' stat-cache hook for working copies in a
   synced folder; CI's `hooks` job checks the copies against the samebytes tag.
-- CI runs `actions/checkout@v5` and `actions/setup-python@v6`, which run on
+- CI runs `actions/checkout@v7` and `actions/setup-python@v7`, which run on
   Node 24; the v4 and v5 they replace targeted the deprecated Node 20.
 - Package metadata lists each supported Python version and macOS, and links
   the issue tracker and this changelog.
@@ -18,7 +18,7 @@
   test extra), the copy the family shares. The import rule now answers on
   Python 3.9 instead of skipping there, and async definitions need a
   docstring too.
-- samebytes v0.5.0 in the test extra and in CI's `hooks` job, which had sat on
+- samebytes v0.6.0 in the test extra and in CI's `hooks` job, which had sat on
   v0.1.0; `tests/test_rules.py` holds every git pin to one ref and every
   `LaunchConfig` field to a help comment. `port_tries` gets its own: the
   comment above it was written for `port_first` and reached only that field.
